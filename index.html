@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duo d'Essence – Ta mallette autofinancée</title>
+<meta name="theme-color" content="#1F3D2B">
+<link rel="icon" type="image/png" href="icon-192.png?v=2">
+<link rel="apple-touch-icon" href="icon-192.png?v=2">
+<link rel="manifest" href="manifest.json?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FBF7EE}
+img{max-width:100%}
+a{color:#1F3D2B}a:hover{color:#2E5940}
+.cplink{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #C9A24A;background:#1F3D2B;color:#FBF7EE;border-radius:999px;padding:8px 16px;font:600 13px Montserrat,sans-serif;letter-spacing:0;text-transform:none;cursor:pointer;min-height:40px}
+</style>
+</head>
+<body>
+<div style="background: #FBF7EE; color: #2E2A22; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 1.65; min-height: 100vh">
+
+<nav style="background: #FFFFFF; border-bottom: 1px solid #EADFC4">
+<div style="max-width: 1120px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<img src="logo.png" alt="Duo d'Essence, parfums et cosmétiques" style="height: 62px; width: auto; display: block">
+<div style="display: flex; gap: 24px; align-items: center; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; flex-wrap: wrap">
+<a href="#calcul" style="color: #1F3D2B; text-decoration: none">Le principe</a>
+<a href="#compteur" style="color: #1F3D2B; text-decoration: none">Mon compteur</a>
+<a href="#liste" style="color: #1F3D2B; text-decoration: none">Liste des parfums</a>
+<button class="cplink" id="cplink" type="button">🔗 Copier le lien</button>
+</div>
+</div>
+</nav>
+
+<header style="background: linear-gradient(180deg, #F5EDD8 0%, #FBF7EE 100%)">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 80px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #8A6420; font-weight: 600"><span style="width: 32px; height: 1px; background: #C9A24A"></span>Démarrer avec Chogan</div>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(46px, 6vw, 76px); line-height: 1.02; color: #2E2A22; letter-spacing: -0.01em">Ta mallette, <em style="color: #9A7024; font-style: italic">autofinancée</em>.</h1>
+<p style="margin: 0; font-size: 19px; max-width: 520px; color: #4A4436">Lance ton activité <strong style="color: #1F3D2B; font-weight: 600">sans avancer un centime</strong> : 10 parfums vendus suffisent pour payer ton Business Starter Kit.</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 6px">
+<a href="#calcul" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; background: #1F3D2B; color: #FBF7EE; text-decoration: none; border-radius: 10px; font-weight: 600; font-size: 15px; letter-spacing: 0.02em">Voir comment ça marche</a>
+<a href="#liste" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: transparent; color: #1F3D2B; text-decoration: none; border-radius: 10px; font-weight: 600; font-size: 15px; border: 1.5px solid #C9A24A">Liste des parfums</a>
+</div>
+<div style="display: flex; gap: 0; margin-top: 18px; border-top: 1px solid #E2D3AA; padding-top: 22px; flex-wrap: wrap; row-gap: 16px">
+<div style="flex: 1 1 120px; padding-right: 16px"><div style="font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 600; line-height: 1; color: #1F3D2B">10</div><div style="font-size: 13px; color: #5A5345; margin-top: 6px">parfums à vendre</div></div>
+<div style="flex: 1 1 120px; padding: 0 16px; border-left: 1px solid #E2D3AA"><div style="font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 600; line-height: 1; color: #1F3D2B">0 €</div><div style="font-size: 13px; color: #5A5345; margin-top: 6px">à avancer</div></div>
+<div style="flex: 1 1 120px; padding-left: 16px; border-left: 1px solid #E2D3AA"><div style="font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 600; line-height: 1; color: #1F3D2B">135</div><div style="font-size: 13px; color: #5A5345; margin-top: 6px">références en mallette</div></div>
+</div>
+</div>
+<div style="flex: 1 1 440px; position: relative">
+<img src="mallette.jpg" alt="La mallette dorée Olfazeta avec les 7 catalogues du Business Starter Kit" style="width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 18px; display: block; box-shadow: 0 30px 60px -20px rgba(46, 42, 34, 0.35)">
+<div style="position: absolute; left: -14px; bottom: -22px; background: #FFFFFF; border-radius: 12px; padding: 14px 20px; box-shadow: 0 12px 30px rgba(46, 42, 34, 0.15); display: flex; flex-direction: column"><span style="font-size: 12px; color: #5A5345; letter-spacing: 0.06em; text-transform: uppercase">Business Starter Kit</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; color: #1F3D2B; line-height: 1.1">159,90 € <span style="font-size: 17px; color: #6B6455; text-decoration: line-through; font-weight: 500">244,90 €</span></span></div>
+</div>
+</div>
+</header>
+
+<section id="calcul" style="background: #FFFFFF; border-top: 1px solid #EADFC4; border-bottom: 1px solid #EADFC4">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 48px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #8A6420; font-weight: 600"><span style="width: 32px; height: 1px; background: #C9A24A"></span>Le principe<span style="width: 32px; height: 1px; background: #C9A24A"></span></div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 4.6vw, 54px); line-height: 1.08; font-weight: 600">10 parfums, ta mallette est payée</h2>
+<p style="margin: 0; max-width: 600px; color: #4A4436">Tes clients paient leur parfum, tu passes leur commande, et la différence finance ton kit de démarrage.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0; border: 1px solid #EADFC4; border-radius: 16px; overflow: hidden">
+<div style="padding: 32px 28px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #EADFC4; background: #FFFFFF">
+<div style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #8A6420; font-weight: 600">Étape 1</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 600; line-height: 1.05; margin-top: 10px">10 parfums</div>
+<div style="font-weight: 600; color: #1F3D2B">vendus à 35 €</div>
+<div style="font-size: 14px; color: #5A5345">Le flacon de 70 ml, au prix public.</div>
+</div>
+<div style="padding: 32px 28px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #EADFC4; background: #FFFFFF">
+<div style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #8A6420; font-weight: 600">Étape 2</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 600; line-height: 1.05; margin-top: 10px">350 €</div>
+<div style="font-weight: 600; color: #1F3D2B">encaissés</div>
+<div style="font-size: 14px; color: #5A5345">Tes clients te paient leur commande.</div>
+</div>
+<div style="padding: 32px 28px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #EADFC4; background: #FFFFFF">
+<div style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #8A6420; font-weight: 600">Étape 3</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 600; line-height: 1.05; margin-top: 10px">175 €</div>
+<div style="font-weight: 600; color: #1F3D2B">pour la commande clients</div>
+<div style="font-size: 14px; color: #5A5345">Tu commandes leurs parfums sur ton site.</div>
+</div>
+<div style="padding: 32px 28px; display: flex; flex-direction: column; gap: 6px; background: #FBF7EE">
+<div style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #8A6420; font-weight: 600">Étape 4</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 600; line-height: 1.05; margin-top: 10px">159,90 €</div>
+<div style="font-weight: 600; color: #1F3D2B">pour ta mallette</div>
+<div style="font-size: 14px; color: #5A5345">Le Business Starter Kit, financé.</div>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 16px; justify-content: center">
+<div style="font-weight: 600; font-size: 14px; color: #5A5345; letter-spacing: 0.04em">Répartition de tes 350 €</div>
+<div style="display: flex; height: 52px; border-radius: 10px; overflow: hidden; font-weight: 600; font-size: 14px">
+<div style="flex: 175; background: #1F3D2B; color: #FBF7EE; display: flex; align-items: center; justify-content: center">175 €</div>
+<div style="flex: 159.9; background: #C9A24A; color: #2E2A22; display: flex; align-items: center; justify-content: center">159,90 €</div>
+<div style="flex: 15.1; min-width: 72px; background: #F3EAD3; color: #2E2A22; display: flex; align-items: center; justify-content: center; border-left: 2px solid #FFFFFF">15,10 €</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px 26px; font-size: 13px; color: #4A4436">
+<div style="display: flex; align-items: center; gap: 8px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #1F3D2B"></span>Commande de tes clients</div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #C9A24A"></span>Ta mallette</div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #F3EAD3; border: 1px solid #E2D3AA"></span>Il te reste</div>
+</div>
+</div>
+<div style="flex: 1 1 340px; background: #1F3D2B; color: #FBF7EE; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 8px; justify-content: center">
+<div style="font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: #E8CF8C; font-weight: 600">Résultat</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600; line-height: 1.12">Ta mallette est payée, et il te reste 15,10 €</div>
+<div style="font-size: 14px; color: #DCE5D2">Zéro euro sorti de ta poche, et déjà un premier bénéfice.</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="compteur" style="max-width: 1120px; margin: 0 auto; padding: 96px 24px 40px">
+<div style="background: #FFFFFF; border-radius: 20px; padding: 56px 28px; display: flex; flex-direction: column; gap: 26px; align-items: center; text-align: center; box-shadow: 0 1px 2px rgba(46, 42, 34, 0.05), 0 18px 40px -18px rgba(46, 42, 34, 0.18)">
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: center">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #8A6420; font-weight: 600"><span style="width: 32px; height: 1px; background: #C9A24A"></span>Mon compteur<span style="width: 32px; height: 1px; background: #C9A24A"></span></div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 4.4vw, 50px); line-height: 1.08; font-weight: 600">Remplis ta mallette</h2>
+<p style="margin: 0; color: #4A4436; max-width: 520px">À chaque parfum vendu, appuie sur « + ». À 10, ta mallette est financée.</p>
+</div>
+<svg width="240" height="204" viewBox="0 0 200 170" role="img" id="mSvg" aria-label="Mallette remplie à 0 %" style="max-width: 75%; height: auto">
+<defs><clipPath id="corps-mallette"><rect x="10" y="40" width="180" height="120" rx="18"/></clipPath></defs>
+<path d="M70 40 V24 a10 10 0 0 1 10 -10 h40 a10 10 0 0 1 10 10 V40" fill="none" stroke="#1F3D2B" stroke-width="8"/>
+<rect x="10" y="40" width="180" height="120" rx="18" fill="#F3EAD3"/>
+<g clip-path="url(#corps-mallette)"><rect x="10" id="mFill" y="160" width="180" height="0" fill="#C9A24A"/></g>
+<rect x="10" y="40" width="180" height="120" rx="18" fill="none" stroke="#1F3D2B" stroke-width="6"/>
+<rect x="88" y="34" width="24" height="14" rx="4" fill="#1F3D2B"/>
+<text x="100" y="114" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="40" font-weight="700" fill="#2E2A22" id="mCount">0 / 10</text>
+</svg>
+<div id="mBottles" style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center"></div>
+<div style="width: 100%; max-width: 520px; height: 10px; background: #F3EAD3; border-radius: 999px; overflow: hidden">
+<div id="mBar" style="height: 100%; width: 0%; background: linear-gradient(90deg, #1F3D2B, #C9A24A); border-radius: 999px; transition: width 0.3s ease"></div>
+</div>
+<div style="font-weight: 600; font-size: 18px; color: #1F3D2B" id="mMsg"></div>
+<div style="display: flex; align-items: center; gap: 24px">
+<button type="button" id="mMinus" aria-label="Retirer un parfum" style="width: 56px; height: 56px; border-radius: 50%; border: 1.5px solid #C9A24A; background: #FFFFFF; color: #1F3D2B; font-size: 28px; cursor: pointer; line-height: 1">−</button>
+<div style="min-width: 150px"><div style="font-size: 12px; color: #5A5345; letter-spacing: 0.12em; text-transform: uppercase">Encaissé</div><div style="font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 600; line-height: 1.1" id="mEnc">0,00 €</div></div>
+<button type="button" id="mPlus" aria-label="Ajouter un parfum vendu" style="width: 56px; height: 56px; border-radius: 50%; border: 1.5px solid #1F3D2B; background: #1F3D2B; color: #FBF7EE; font-size: 28px; cursor: pointer; line-height: 1">+</button>
+</div>
+<button type="button" id="mReset" style="background: none; border: none; color: #5A5345; text-decoration: underline; font-family: Montserrat, sans-serif; font-size: 13px; cursor: pointer; min-height: 44px">Remettre à zéro</button>
+</div>
+</section>
+
+<section style="background: #1F3D2B; color: #FBF7EE"><div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #E8CF8C; font-weight: 600"><span style="width: 32px; height: 1px; background: #E8CF8C"></span>Et si tu en vends plus ?<span style="width: 32px; height: 1px; background: #E8CF8C"></span></div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 4.4vw, 50px); line-height: 1.08; font-weight: 600; color: #FBF7EE">Fais ton calcul</h2>
+<p style="margin: 0; color: #DCE5D2">Choisis le nombre de parfums vendus (70 ml à 35 €) :</p>
+</div>
+<div id="cOpts" style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0; background: #FFFFFF; color: #2E2A22; border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.4)">
+<div style="padding: 24px 26px; border-right: 1px solid #EADFC4"><div style="font-size: 12px; color: #5A5345; letter-spacing: 0.12em; text-transform: uppercase">Tu encaisses</div><div style="font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 600" id="cEnc"></div></div>
+<div style="padding: 24px 26px; border-right: 1px solid #EADFC4"><div style="font-size: 12px; color: #5A5345; letter-spacing: 0.12em; text-transform: uppercase">Commande clients</div><div style="font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 600" id="cCom"></div></div>
+<div style="padding: 24px 26px; border-right: 1px solid #EADFC4"><div style="font-size: 12px; color: #5A5345; letter-spacing: 0.12em; text-transform: uppercase">Ta mallette</div><div style="font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 600">159,90 €</div></div>
+<div style="padding: 24px 26px; background: #F5EDD8"><div style="font-size: 12px; color: #5A5345; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600">Il te reste</div><div style="font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 700; color: #1F3D2B" id="cRes"></div></div>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF; border-top: 1px solid #EADFC4; border-bottom: 1px solid #EADFC4">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<img src="mallette-ouverte.jpg" alt="Mallette d'échantillons ouverte avec un flacon de parfum" style="flex: 1 1 320px; max-width: 420px; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px; box-shadow: 0 30px 60px -24px rgba(46, 42, 34, 0.35); margin: 0 auto">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #8A6420; font-weight: 600"><span style="width: 32px; height: 1px; background: #C9A24A"></span>Ce que tu reçois</div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 4.4vw, 50px); line-height: 1.08; font-weight: 600">Le Business Starter Kit</h2>
+<div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 46px; font-weight: 700; color: #1F3D2B; line-height: 1">159,90 €</span>
+<span style="font-size: 17px; color: #6B6455; text-decoration: line-through">244,90 €</span>
+</div>
+<p style="margin: 0; color: #4A4436">Tout ce qu'il faut pour faire sentir, conseiller et vendre dès le premier jour.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; border-top: 1px solid #EADFC4">
+<li style="padding: 16px 0; border-bottom: 1px solid #EADFC4; display: flex; gap: 14px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span><strong style="font-weight: 600">Mallette d'échantillons</strong> : 135 références de parfums</span></li>
+<li style="padding: 16px 0; border-bottom: 1px solid #EADFC4; display: flex; gap: 14px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span><strong style="font-weight: 600">7 catalogues</strong> + flyer kit activation</span></li>
+<li style="padding: 16px 0; border-bottom: 1px solid #EADFC4; display: flex; gap: 14px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span><strong style="font-weight: 600">8 échantillons</strong> de parfum d'ambiance</span></li>
+<li style="padding: 16px 0; border-bottom: 1px solid #EADFC4; display: flex; gap: 14px; align-items: center; flex-wrap: wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true" style="flex: none"><path d="M20 6 9 17l-5-5"/></svg><span>Mallette au choix :</span><span style="display: flex; gap: 8px"><span title="Noir" style="width: 20px; height: 20px; border-radius: 50%; background: #1E1C1A"></span><span title="Or" style="width: 20px; height: 20px; border-radius: 50%; background: #C9A24A"></span><span title="Fuchsia" style="width: 20px; height: 20px; border-radius: 50%; background: #D6247A"></span><span title="Rouge" style="width: 20px; height: 20px; border-radius: 50%; background: #C8262E"></span></span><span style="font-size: 14px; color: #5A5345">noir, or, fuchsia, rouge</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 44px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #8A6420; font-weight: 600"><span style="width: 32px; height: 1px; background: #C9A24A"></span>Ton plan d'action<span style="width: 32px; height: 1px; background: #C9A24A"></span></div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 4.4vw, 50px); line-height: 1.08; font-weight: 600">4 étapes pour tes 10 premiers parfums</h2>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 2px solid #1F3D2B"><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: #9A7024; font-style: italic">01</span><strong style="font-size: 17px; font-weight: 600">Crée ta liste de 50 noms</strong><span style="font-size: 14px; color: #5A5345">Famille, anciennes relations, entourage actuel : voisins, collègues, parents d'école, commerçants… Ne fais pas de tri !</span></li>
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 2px solid #1F3D2B"><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: #9A7024; font-style: italic">02</span><strong style="font-size: 17px; font-weight: 600">Envoie ton message</strong><span style="font-size: 14px; color: #5A5345">Le message ci-dessous + la liste des parfums, à chaque personne de ta liste.</span></li>
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 2px solid #1F3D2B"><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: #9A7024; font-style: italic">03</span><strong style="font-size: 17px; font-weight: 600">Lance ta commande groupée</strong><span style="font-size: 14px; color: #5A5345">Fixe une date de clôture et encaisse les commandes de tes clients.</span></li>
+<li style="display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 2px solid #C9A24A"><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: #9A7024; font-style: italic">04</span><strong style="font-size: 17px; font-weight: 600">Commande tout</strong><span style="font-size: 14px; color: #5A5345">Les parfums de tes clients (175 €) et ta mallette (159,90 €). C'est parti !</span></li>
+</ol>
+</section>
+
+<section style="background: #F5EDD8; color: #2E2A22">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 36px; align-items: center">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #8A6420; font-weight: 600"><span style="width: 32px; height: 1px; background: #C9A24A"></span>Exemple de message à envoyer<span style="width: 32px; height: 1px; background: #C9A24A"></span></div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 4.4vw, 50px); line-height: 1.08; font-weight: 600; color: #1F3D2B">Tu n'as plus qu'à copier</h2>
+<p style="margin: 0; color: #4A4436; max-width: 560px">À toutes les personnes que tu connais, de près ou de loin. Joins la liste des parfums avec le message.</p>
+</div>
+<div style="background: #FFFFFF; color: #2E2A22; border-radius: 18px 18px 18px 4px; border-left: 4px solid #1F3D2B; padding: 36px 38px; max-width: 760px; font-size: 16px; line-height: 1.8; box-shadow: 0 30px 60px -24px rgba(31, 61, 43, 0.35)">
+<p style="margin: 0 0 14px">Coucou <strong style="color: #1F3D2B">[PRÉNOM]</strong>, comment tu vas ?</p>
+<p style="margin: 0 0 14px">Je voulais te parler de ma nouvelle activité : je propose les parfums Chogan, inspirés des plus grands parfums de marque. Ce ne sont ni des copies ni des contrefaçons, mais des créations à part entière, fabriquées en partenariat avec Sozio, un fabricant qui travaille pour de grandes maisons de parfum.</p>
+<p style="margin: 0 0 14px">Résultat : des extraits de parfum concentrés à 30 %, avec une très belle tenue, à 35 € les 70 ml.</p>
+<p style="margin: 0">Je fais une commande groupée jusqu'au <strong style="color: #1F3D2B">[DATE]</strong>. Tu veux que je t'envoie la liste ? Et si tu hésites, je peux te faire sentir des échantillons.</p>
+</div>
+</div>
+</section>
+
+<section id="liste" style="background: #1F3D2B; color: #FBF7EE"><div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #E8CF8C; font-weight: 600"><span style="width: 32px; height: 1px; background: #E8CF8C"></span>À joindre avec ton message</div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 4.4vw, 50px); line-height: 1.08; font-weight: 600; color: #FBF7EE">La liste des parfums</h2>
+<p style="margin: 0; color: #DCE5D2">Enregistre-la sur ton téléphone puis envoie-la avec ton message. Sur téléphone, tu peux aussi faire un appui long sur l'image puis « Enregistrer l'image ».</p>
+<a href="liste-des-parfums.jpg" download="liste-des-parfums-chogan.jpg" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 28px; background: #C9A24A; color: #1F3D2B; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 15px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>Enregistrer la liste des parfums</a>
+</div>
+<img src="liste-des-parfums.jpg" alt="Liste des parfums Chogan avec références et prix" style="flex: 1 1 440px; width: 100%; max-width: 560px; height: auto; display: block; border-radius: 14px; box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.5); margin: 0 auto; border: 4px solid #FFFFFF">
+</div>
+</section>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 24px">
+<div style="background: #FFFFFF; border: 1px solid #E2D3AA; border-top: 4px solid #1F3D2B; border-radius: 20px; padding: 64px 32px; text-align: center; display: flex; flex-direction: column; gap: 16px; align-items: center">
+<div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(30px, 4vw, 44px); font-weight: 500; line-height: 1.2; color: #2E2A22; max-width: 760px">« N'attends pas d'être prête : agis, et tu seras prête en chemin. »</div>
+<span style="width: 48px; height: 1px; background: #C9A24A"></span>
+<p style="margin: 0; color: #4A4436; max-width: 560px">Une question ? Parles-en à la personne qui t'a proposé l'autofinancement, elle t'accompagne à chaque étape.</p>
+</div>
+</section>
+
+<footer style="background: #FFFFFF; border-top: 1px solid #EADFC4">
+<div style="max-width: 1120px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<img src="logo.png" alt="Duo d'Essence" style="height: 52px; width: auto; display: block">
+<div style="font-size: 12px; color: #6B6455">Calcul indicatif sur la base de parfums 70 ml vendus 35 €.</div>
+</div>
+</footer>
+
+</div>
+<script>
+(function(){
+var fmt=function(v){return v.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' €'};
+var $=function(i){return document.getElementById(i)};
+var c=0;try{var v=parseInt(localStorage.getItem('duo-mallette-compteur'),10);if(v>0)c=v}catch(e){}
+function draw(){
+ var p=Math.min(c,10)/10,reste=Math.max(0,10-c);
+ $('mFill').setAttribute('height',120*p);$('mFill').setAttribute('y',160-120*p);
+ $('mCount').textContent=Math.min(c,10)+' / 10';
+ $('mSvg').setAttribute('aria-label','Mallette remplie à '+Math.round(p*100)+' %');
+ $('mBar').style.width=(p*100)+'%';
+ $('mMsg').textContent=c>=10?'Bravo ! Ta mallette est financée !':(c>0?'Encore '+reste+(reste>1?' parfums':' parfum')+' et ta mallette est financée !':'C’est parti ! Ajoute ton premier parfum vendu.');
+ $('mEnc').textContent=fmt(35*c);
+ var h='';for(var i=0;i<10;i++)h+='<svg width="24" height="32" viewBox="0 0 26 34" aria-hidden="true"><rect x="9" y="1" width="8" height="6" rx="1.5" fill="#1F3D2B"/><rect x="3" y="8" width="20" height="24" rx="5" fill="'+(i<c?'#C9A24A':'#FFFFFF')+'" stroke="#1F3D2B" stroke-width="2"/></svg>';
+ $('mBottles').innerHTML=h;
+}
+function save(n){c=Math.max(0,Math.min(99,n));try{localStorage.setItem('duo-mallette-compteur',String(c))}catch(e){}draw()}
+$('mPlus').onclick=function(){save(c+1)};$('mMinus').onclick=function(){save(c-1)};$('mReset').onclick=function(){save(0)};
+draw();
+var n=10,base='min-width: 110px; min-height: 46px; padding: 8px 20px; border-radius: 10px; font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 600; cursor: pointer; ';
+function calc(){
+ var o=$('cOpts');o.innerHTML='';
+ [10,15,20,30].forEach(function(v){var b=document.createElement('button');b.type='button';b.textContent=v+' parfums';
+  b.setAttribute('style',base+(v===n?'background: #C9A24A; color: #1F3D2B; border: 1.5px solid #C9A24A;':'background: transparent; color: #FBF7EE; border: 1.5px solid rgba(251, 247, 238, 0.45);'));
+  b.onclick=function(){n=v;calc()};o.appendChild(b)});
+ $('cEnc').textContent=fmt(35*n);$('cCom').textContent=fmt(17.5*n);$('cRes').textContent=fmt(17.5*n-159.9);
+}
+calc();
+var b=$('cplink'),u="https://duodessence.github.io/autofinancement/";
+b.onclick=function(){var ok=function(){b.textContent="✓ Lien copié";setTimeout(function(){b.textContent="🔗 Copier le lien"},2500)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,function(){f()})}else f();
+function f(){var t=document.createElement("textarea");t.value=u;document.body.appendChild(t);t.select();try{document.execCommand("copy");ok()}catch(e){prompt("Copie ce lien :",u)}t.remove()}};
+})();
+</script>
+</body>
+</html>
